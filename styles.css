@@ -232,37 +232,6 @@ nav .container {
     margin-bottom: 24px;
 }
 
-.availability-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 16px;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--text-primary);
-}
-
-.availability-badge .dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #16A34A;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-    .availability-badge .dot {
-        animation: pulse 2.5s ease-in-out infinite;
-    }
-
-    @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.4; }
-    }
-}
-
 .role-label {
     display: inline-block;
     padding: 8px 16px;
